@@ -29,6 +29,12 @@ h2{
     color: darkgreen;
 }
 
+p{
+    font-size: 16px;
+    text-align: justify center;
+    color: darkgreen;
+}
+
 img {
     display: block;
     max-width: 100%;
