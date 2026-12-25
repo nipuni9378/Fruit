@@ -1,0 +1,37 @@
+/* Responsive page settings */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: lightgreen;
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    font-weight: bold;
+    text-decoration: underline;
+    text-align: center;
+    color: darkblue;
+}
+
+h3{
+    font-weight: semi-bold;
+    text-align: center;
+    color: darkgreen;
+}
+
+h2{
+    font-weight: semi-bold;
+    text-align: center;
+    color: darkgreen;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+}
